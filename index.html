@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>挪车拨打13527520721</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="flex flex-col items-center justify-center min-h-screen bg-gray-100 p-4">
+    <h3 class="text-2xl font-bold text-gray-800 mb-4">立即拨打联系车主</h3>
+    <p class="text-gray-600 mb-6">电话号码：13527520721</p >
+    <div id="qrcode" class="border-4 border-white rounded-lg shadow-lg p-3 bg-white"></div>
+    
+    <script src="https://cdn.jsdelivr.net/npm/qrcode@1.5.1/build/qrcode.min.js"></script>
+    <script>
+        // 已设置目标手机号为13527520721
+        const phoneNumber = "tel:13527520721";
+        // 生成300px尺寸的二维码，样式简洁清晰
+        QRCode.toCanvas(document.getElementById('qrcode'), phoneNumber, {
+            width: 300,
+            margin: 1,
+            color: {
+                dark: '#000000',
+                light: '#ffffff'
+            }
+        }, (error) => {
+            if (error) console.error(error);
+        });
+    </script>
+</body>
+</html>
